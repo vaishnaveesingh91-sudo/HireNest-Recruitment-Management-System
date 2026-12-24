@@ -21,7 +21,7 @@ type Stats = {
   rejected: number;
 };
 
-const API = 'http://127.0.0.1:8000/api';
+const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api';
 
 const emptyForm = {
   name: '',
